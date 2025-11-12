@@ -12,7 +12,6 @@ Working with Oracle PL/SQL (4+ years) and building modern web products on the si
 **Frontend:** Next.js · React · TypeScript · Tailwind  
 **Backend:** Firebase (Auth, Firestore, Storage) · Node.js · Express · MySQL  
 **Other experience:** Oracle Database · PL/SQL · Oracle Forms · Oracle Reports · Java  
-**Learning:** Python · React Native  
 **Tools:** Git · GitHub · Postman
 
 ---
@@ -30,15 +29,18 @@ The idea is simple: you teach what you know, earn credits, and use them to learn
 - Spend credits to book lessons from other users  
 - Instructor reputation based on ratings, feedback, attendance, and total hours taught
 
-*(coming soon: live link)*
+*(deploying soon – works locally, you can clone and run)*
 
 ---
 
 ### 💬 Let's talk
+
+Open to **remote opportunities** working with modern web stack
 
 📧 **andredejs1911@gmail.com**  
 💼 **LinkedIn:** [https://www.linkedin.com/in/andreldss/](https://www.linkedin.com/in/andreldss/)
 
 ---
 
-Software Developer @ Copobras S/A (2021–present)
+*Currently: Software Developer @ Copobras S/A (2021–present)*  
+*Working with Oracle Forms, Reports, and PL/SQL*
