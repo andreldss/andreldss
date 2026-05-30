@@ -1,46 +1,32 @@
-## 👋 André here
+# André Luiz dos Santos
 
-Full-stack dev from Brazil building with Next.js, TypeScript, and Firebase.
-Trying to take ideas out of my head and put them into the real world.
+Full-Stack Software Engineer based in Brazil, with backend focus.
 
-Working with Oracle PL/SQL (4+ years) and building modern web products on the side.
+I have 4 years of experience in enterprise systems, REST APIs, and 
+relational databases. I started as a trainee at COPOBRAS S/A working on a 
+legacy ERP in Oracle/PL-SQL and moved on to a junior engineer role before 
+leaving in January 2026 to help with my family's business, where I built 
+the Charme Eventos management system from scratch.
 
----
+### Currently
 
-### 🔨 What I'm working with
+Working on the [Charme Eventos](https://andreluizsantos.dev/projects/charme) 
+management platform: a system in production that replaced spreadsheets, 
+WhatsApp, Google Drive, and paper in the operations of a graduation events 
+company. Includes payment gateway integration, role-based access control, 
+internal file storage, and real financial operations with 200+ registered 
+participants.
 
-**Frontend:** Next.js · React · TypeScript · Tailwind  
-**Backend:** Firebase (Auth, Firestore, Storage) · Node.js · Express · MySQL  
-**Other experience:** Oracle Database · PL/SQL · Oracle Forms · Oracle Reports · Java  
-**Tools:** Git · GitHub · Postman
+### Stack
 
----
+**Backend:** Node.js, NestJS, TypeScript, Express, Prisma, REST APIs  
+**Frontend:** Next.js, React, Tailwind  
+**Databases:** MySQL, Oracle (PL/SQL)  
+**Integrations and tools:** Pagar.me, JWT, Firebase Auth, Playwright, 
+nodemailer, Git
 
-### 🚀 Current focus
+### Find me
 
-**Tred** – a platform where people exchange knowledge without money
-
-Built with **Next.js 15, TypeScript, Firebase: auth, firestore, storage and functions**.  
-The idea is simple: you teach what you know, earn credits, and use them to learn something else.
-
-**Features:**
-- Google sign-in and user profiles  
-- 1 hour taught = 1 credit earned  
-- Spend credits to book lessons from other users  
-- Instructor reputation based on ratings, feedback, attendance, and total hours taught
-
-*(deploying soon – works locally, you can clone and run)*
-
----
-
-### 💬 Let's talk
-
-Open to **remote opportunities** working with modern web stack
-
-📧 **andredejs1911@gmail.com**  
-💼 **LinkedIn:** [https://www.linkedin.com/in/andreldss/](https://www.linkedin.com/in/andreldss/)
-
----
-
-*Currently: Software Developer @ Copobras S/A (2021–present)*  
-*Working with Oracle Forms, Reports, and PL/SQL*
+- **Portfolio:** [andreluizsantos.dev](https://andreluizsantos.dev)
+- **LinkedIn:** [linkedin.com/in/andreldss](https://www.linkedin.com/in/andreldss)
+- **Email:** andredejs1911@gmail.com
